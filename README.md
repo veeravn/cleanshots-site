@@ -1,6 +1,6 @@
-# CleanShots — public site
+# Dupless — public site
 
-Public landing page and privacy policy for the **CleanShots** iOS app
+Public landing page and privacy policy for the **Dupless** iOS app
 (on-device photo deduplication). Served via GitHub Pages.
 
 - `index.html` — landing page
